@@ -1067,6 +1067,16 @@ body.simple-mode .day-cell[data-level="ปานกลาง"]:hover {
   border-bottom: 1px solid var(--border);
 }
 
+.jan-summary-partial {
+  margin: 0 0 8px;
+  padding: 4px 8px;
+  font-size: 12px;
+  color: #6b4e10;
+  background: #f5ebd1;
+  border: 1px solid #d4b467;
+  border-radius: 2px;
+}
+
 .jan-summary-lines {
   display: flex;
   flex-direction: column;
