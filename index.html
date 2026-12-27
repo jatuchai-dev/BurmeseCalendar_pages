@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ปฏิทินฤกษ์มงคลตำราหลวงปู่โอภาส โอภาโส | วันดี–วันเสีย พ.ศ. 2569–2575</title>
+  <meta name="description" content="ปฏิทินวันดี-วันเสียตามตำราพม่าแปลไทย พ.ศ. 2569–2575 (รวม 2,207 วัน) พร้อมระบบกรองระดับวัน โหมดคนทั่วไป ทิศหัวนาค และดัชนีวันมงคลรายปี" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Noto+Sans+Myanmar:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header & Controls -->
+    <header class="topbar">
+      <div class="topbar-row topbar-brand-row">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <span class="dot-good-best"></span>
+          </div>
+          <div>
+            <h1 class="brand-title">ปฏิทินฤกษ์มงคลตำราหลวงปู่โอภาส โอภาโส</h1>
+            <p class="brand-subtitle">17 ธ.ค. 2569 – 31 ธ.ค. 2575 (2,207 วัน) · อ้างอิงระบบ จ.ศ. ,ขึ้นแรมของพม่า และฤกษ์พม่า</p>
+          </div>
+        </div>
+
+        <nav class="view-tabs" role="tablist" aria-label="มุมมองปฏิทิน">
+          <button type="button" class="tab-btn active" id="tabCalendar" role="tab" aria-selected="true" data-view="calendar">
+            ปฏิทินรายเดือน
+          </button>
+          <button type="button" class="tab-btn" id="tabIndex" role="tab" aria-selected="false" data-view="index">
+            ดัชนีวันมงคลรายปี
+          </button>
+        </nav>
+
+        <button type="button" class="mobile-filter-btn" id="mobileFilterToggle" aria-expanded="false" aria-controls="sidebar">
+          ตัวกรอง
+        </button>
+      </div>
+
+      <div class="topbar-row topbar-nav-row">
+        <div class="nav-controls">
+          <button type="button" class="icon-btn" id="prevBtn" title="เดือนก่อนหน้า" aria-label="เดือนก่อนหน้า">‹</button>
+          <select id="yearSelect" class="select-control" aria-label="เลือกปี พ.ศ."></select>
+          <select id="monthSelect" class="select-control" aria-label="เลือกเดือน"></select>
+          <button type="button" class="icon-btn" id="nextBtn" title="เดือนถัดไป" aria-label="เดือนถัดไป">›</button>
+          <button type="button" class="btn-secondary" id="todayBtn">วันนี้</button>
+        </div>
+
+        <label class="mode-switch" for="simpleModeToggle" title="เน้นเฉพาะวันดีมาก/ดี และคงกรอบเตือนวันปนกัน">
+          <input type="checkbox" id="simpleModeToggle" />
+          <span class="switch-track"><span class="switch-thumb"></span></span>
+          <span class="switch-label">โหมดคนทั่วไป</span>
+        </label>
+      </div>
+
+      <!-- Color Legend -->
+      <div class="legend-bar" aria-label="คำอธิบายสีระดับวัน">
+        <div class="legend-group" id="legendLevels"></div>
+        <div class="legend-divider" aria-hidden="true"></div>
+        <div class="legend-group legend-bottom-symbols">
+          <span class="legend-item" title="วันพระ / วันอุโบสถ"><span class="sym-badge sym-wanphra">พระ</span>วันพระ</span>
+          <span class="legend-item" title="วันโกน (ก่อนวันพระ 1 วัน)"><span class="sym-badge sym-wankon">โกน</span>วันโกน</span>
+          <span class="legend-item" title="วันเพ็ญ (ขึ้น 15 ค่ำ)"><span class="sym-badge sym-full">●</span>วันเพ็ญ</span>
+          <span class="legend-item" title="วันดับ (แรม 14–15 ค่ำ)"><span class="sym-badge sym-new">●</span>วันดับ</span>
+          <span class="legend-item" title="วันเปลี่ยนจุลศักราชใหม่ (17 เม.ย.)"><span class="sym-badge sym-era">จ.ศ.</span>เปลี่ยน จ.ศ.</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <!-- Left Sidebar -->
+      <aside class="sidebar" id="sidebar" aria-label="ตัวกรองและการค้นหา">
+        <div class="sidebar-mobile-header">
+          <strong>ตัวกรองและค้นหา</strong>
+          <button type="button" class="icon-btn" id="sidebarCloseBtn" aria-label="ปิดแถบตัวกรอง">✕</button>
+        </div>
+
+        <section class="panel">
+          <h2 class="panel-title">ค้นหา</h2>
+          <div class="search-box">
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="ฤกษ์, ทิศหัวนาค, เทศกาล..."
+              autocomplete="off"
+              aria-label="ค้นหาฤกษ์ ทิศหัวนาค หรือเทศกาล"
+            />
+            <button type="button" class="search-clear" id="searchClearBtn" hidden aria-label="ล้างคำค้นหา">✕</button>
+          </div>
+          <div class="quick-chips">
+            <button type="button" class="chip" data-query="วันพระ">วันพระ</button>
+            <button type="button" class="chip" data-query="ทิศเหนือ">ทิศเหนือ</button>
+            <button type="button" class="chip" data-query="ทิศตะวันออก">ทิศตะวันออก</button>
+            <button type="button" class="chip" data-query="สงกรานต์">สงกรานต์</button>
+            <button type="button" class="chip" data-query="ราช">วันราชา</button>
+          </div>
+          <div class="search-scope-row">
+            <span id="searchStatus" class="muted-text">ค้นหาในปีที่เลือก</span>
+            <button type="button" class="link-btn" id="searchAllYearsBtn">โหลดค้นหาทั้ง 7 ปี</button>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head-row">
+            <h2 class="panel-title">ระดับวัน (7 ระดับ)</h2>
+            <div class="mini-actions">
+              <button type="button" class="link-btn" id="selectAllLevels">ทั้งหมด</button>
+              <button type="button" class="link-btn" id="clearAllLevels">ล้าง</button>
+            </div>
+          </div>
+          <div id="levelFilters" class="filter-list"></div>
+          <p class="filter-hint">สีเหลือง/อำพันคือวันมีทั้งดีและเสียปนกัน <strong>ไม่ควรปัดเป็นวันดี</strong></p>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head-row">
+            <h2 class="panel-title">วันสำคัญ / จันทรคติ</h2>
+            <button type="button" class="link-btn" id="clearSpecialFilters">ล้าง</button>
+          </div>
+          <div id="specialFilters" class="filter-list"></div>
+        </section>
+
+        <section class="panel panel-stats" id="monthStatsPanel">
+          <h2 class="panel-title" id="statsTitle">สรุปประจำเดือน</h2>
+          <div id="statsSummary" class="stats-grid"></div>
+        </section>
+      </aside>
+
+      <div class="sidebar-backdrop" id="sidebarBackdrop" hidden></div>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <div id="errorBanner" class="banner banner-error" hidden></div>
+        <div id="loadingOverlay" class="loading-bar" hidden>
+          <span class="spinner" aria-hidden="true"></span>
+          <span id="loadingText">กำลังโหลดข้อมูล...</span>
+        </div>
+
+        <!-- Monthly Calendar View -->
+        <section id="calendarView" aria-label="ตารางปฏิทินรายเดือน">
+          <div class="calendar-header">
+            <div>
+              <h2 class="calendar-month-title" id="calendarMonthTitle">—</h2>
+              <p class="calendar-month-meta" id="calendarMonthMeta">—</p>
+            </div>
+            <div class="calendar-header-badges" id="calendarBadges"></div>
+          </div>
+
+          <div class="calendar-card">
+            <div class="weekday-row" role="row">
+              <div class="weekday-cell sun">อา.</div>
+              <div class="weekday-cell">จ.</div>
+              <div class="weekday-cell">อ.</div>
+              <div class="weekday-cell">พ.</div>
+              <div class="weekday-cell">พฤ.</div>
+              <div class="weekday-cell">ศ.</div>
+              <div class="weekday-cell sat">ส.</div>
+            </div>
+            <div class="calendar-grid" id="calendarGrid" role="grid" aria-label="วันในเดือน"></div>
+          </div>
+
+          <!-- Search / Active Filter Results List -->
+          <section class="results-card" id="searchResultsSection" hidden>
+            <div class="results-head">
+              <h3 id="searchResultsTitle">ผลการค้นหา</h3>
+              <button type="button" class="link-btn" id="resetAllFiltersBtn">รีเซ็ตตัวกรองทั้งหมด</button>
+            </div>
+            <div id="searchResultsList" class="results-list"></div>
+          </section>
+        </section>
+
+        <!-- Annual Auspicious Index View -->
+        <section id="indexView" hidden aria-label="ดัชนีวันมงคลรายปี">
+          <div class="calendar-header">
+            <div>
+              <h2 class="calendar-month-title" id="indexYearTitle">ดัชนีวันมงคลรายปี</h2>
+              <p class="calendar-month-meta" id="indexYearMeta">แสดงเฉพาะวันดีมาก และวันดี (ไม่รวมวันปนกัน)</p>
+            </div>
+            <div class="index-filter-bar">
+              <button type="button" class="seg-btn active" data-index-level="both">ดีมาก + ดี</button>
+              <button type="button" class="seg-btn" data-index-level="ดีมาก">เฉพาะดีมาก</button>
+              <button type="button" class="seg-btn" data-index-level="ดี">เฉพาะดี</button>
+              <label class="inline-check"><input type="checkbox" id="indexWanphraOnly" /> ตรงวันพระ</label>
+              <label class="inline-check"><input type="checkbox" id="indexWeekendOnly" /> เสาร์–อาทิตย์</label>
+            </div>
+          </div>
+
+          <div class="kpi-row" id="indexKpiRow"></div>
+          <div id="indexMonthsContainer" class="index-months"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Day Detail Drawer / Modal -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="detail-drawer" id="detailDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerDateTitle" hidden>
+    <div class="drawer-topbar">
+      <div class="drawer-nav-btns">
+        <button type="button" class="icon-btn" id="drawerPrevDay" title="วันก่อนหน้า" aria-label="วันก่อนหน้า">‹</button>
+        <button type="button" class="icon-btn" id="drawerNextDay" title="วันถัดไป" aria-label="วันถัดไป">›</button>
+      </div>
+      <span class="drawer-iso" id="drawerIso">—</span>
+      <button type="button" class="icon-btn" id="drawerCloseBtn" title="ปิด" aria-label="ปิดหน้าต่างรายละเอียด">✕</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <script src="./app.js"></script>
+</body>
+</html>

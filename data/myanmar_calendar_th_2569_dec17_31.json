@@ -1,0 +1,964 @@
+{
+  "metadata": {
+    "source_url": "https://myanmar-calendar-myanmar-calendar.vercel.app/?transition=0",
+    "raw_file": "raw_myanmar_2569_dec17_31.json",
+    "glossary_file": "burmese-astrology-glossary.md",
+    "total_days": 15,
+    "date_range": {
+      "start": "2026-12-17",
+      "end": "2026-12-31"
+    },
+    "day_summary_distribution": {
+      "ดีมาก": 2,
+      "ดี": 1,
+      "ปานกลาง": 0,
+      "เสีย": 5,
+      "เสียมาก": 3,
+      "เสียมากที่สุด": 1,
+      "มีทั้งดีและเสียปนกัน": 3
+    },
+    "translation_policy": "Strict glossary-only translation from burmese-astrology-glossary.md (Sections 1-6 & 8); any term not found in glossary is preserved verbatim with [ยังไม่พบใน glossary]."
+  },
+  "days": [
+    {
+      "date_iso": "2026-12-17",
+      "gregorian_date_th": "วันพฤหัสบดีที่ 17 ธันวาคม ค.ศ. 2026",
+      "buddhist_era_date_th": "วันพฤหัสบดีที่ 17 ธันวาคม พ.ศ. 2569",
+      "weekday_my": "ကြာသာပတေး",
+      "weekday_th": "วันพฤหัสบดี",
+      "myanmar_calendar": {
+        "myanmar_year_raw": "၁၃၈၈ ခုနှစ်",
+        "myanmar_year": 1388,
+        "month_my": "နတ်တော်",
+        "month_reading_th": "นัตดอ",
+        "thai_lunar_month": "เดือน ๑ (เดือนอ้าย)",
+        "phase_my": "လဆန်း",
+        "phase_th": "ข้างขึ้น",
+        "lunar_phase_raw_my": "နတ်တော်လဆန်း",
+        "lunar_day_my": "၈",
+        "lunar_day_num": 8,
+        "lunar_day_th": "ขึ้น 8 ค่ำ",
+        "lunar_day_auspiciousness": "ไม่ดี",
+        "lunar_day_meaning_th": "จัณฑาล ขอทาน",
+        "lunar_day_meaning_my": "ဒွန်းစဏ္ဍား"
+      },
+      "astrology_days_matched": [
+        {
+          "term_my": "ပြဿဒါး",
+          "reading_th": "ปยัด-ตะ-ดา / พยาธาดา",
+          "meaning_th": "วันพยาธาดา หลีกเลี่ยงงานมงคล",
+          "level_th": "เสีย",
+          "polarity": "เสีย"
+        },
+        {
+          "term_my": "ဝါရမိတ္တုငယ်",
+          "reading_th": "วาระ-มิตตู-แง",
+          "meaning_th": "วันอริเล็ก, วันศัตรูเล็ก มีข้อเสียเล็กน้อย",
+          "level_th": "ปานกลาง",
+          "polarity": "ปานกลาง"
+        },
+        {
+          "term_my": "ရက်ပုပ်",
+          "reading_th": "แย็ก-โปะ / แย็ก-ปุ๊บ",
+          "meaning_th": "วันเสีย, วันอัปมงคล",
+          "level_th": "เสียมาก",
+          "polarity": "เสีย"
+        }
+      ],
+      "mahabote": {
+        "term_my": "မရဏဖွား",
+        "reading_th": "มะระณะ-พวา",
+        "name_th": "มรณะ",
+        "meaning_th": "วันเสียประจำปีที่ควรเลี่ยงหากเลี่ยงได้",
+        "polarity": "เสีย"
+      },
+      "nakhat": {
+        "term_my": "လူနက္ခတ်",
+        "reading_th": "ลู-นักขัต",
+        "meaning_th": "มนุษย์นักษัตร (นักษัตรคน)"
+      },
+      "naga_head": {
+        "label_my": "နဂါးခေါင်း",
+        "label_th": "ทิศหัวนาค",
+        "direction_my": "တောင်သို့လှည့်",
+        "direction_reading_th": "ตอง-โตะ-แล่",
+        "direction_th": "หันไปทางทิศใต้",
+        "full_raw_my": "နဂါးခေါင်း တောင်သို့လှည့်"
+      },
+      "special_days": [
+        {
+          "term_my": "ဥပုဒ်နေ့",
+          "reading_th": "อุโบะ-เน่",
+          "meaning_th": "วันพระ / วันอุโบสถ"
+        }
+      ],
+      "events": [],
+      "other_terms_unmapped": [],
+      "day_summary": "เสียมาก",
+      "day_summary_note": "ฤกษ์วัน: ပြဿဒါး (เสีย), ဝါရမိတ္တုငယ် (ปานกลาง), ရက်ပုပ် (เสียมาก) | มหาภูต: มรณะ (เสีย) | ดิถี: ไม่ดี"
+    },
+    {
+      "date_iso": "2026-12-18",
+      "gregorian_date_th": "วันศุกร์ที่ 18 ธันวาคม ค.ศ. 2026",
+      "buddhist_era_date_th": "วันศุกร์ที่ 18 ธันวาคม พ.ศ. 2569",
+      "weekday_my": "သောကြာ",
+      "weekday_th": "วันศุกร์",
+      "myanmar_calendar": {
+        "myanmar_year_raw": "၁၃၈၈ ခုနှစ်",
+        "myanmar_year": 1388,
+        "month_my": "နတ်တော်",
+        "month_reading_th": "นัตดอ",
+        "thai_lunar_month": "เดือน ๑ (เดือนอ้าย)",
+        "phase_my": "လဆန်း",
+        "phase_th": "ข้างขึ้น",
+        "lunar_phase_raw_my": "နတ်တော်လဆန်း",
+        "lunar_day_my": "၉",
+        "lunar_day_num": 9,
+        "lunar_day_th": "ขึ้น 9 ค่ำ",
+        "lunar_day_auspiciousness": "ไม่ดี",
+        "lunar_day_meaning_th": "ภีลู ยักษ์",
+        "lunar_day_meaning_my": "ဘီလူး"
+      },
+      "astrology_days_matched": [
+        {
+          "term_my": "ရက်ရာဇာ",
+          "reading_th": "แย็ก-ยาซา",
+          "meaning_th": "วันราชาโชค, วันแห่งความสำเร็จ เหมาะแก่การเริ่มกิจการสำคัญ",
+          "level_th": "ดีมาก",
+          "polarity": "ดี"
+        }
+      ],
+      "mahabote": {
+        "term_my": "အဓိပတိဖွား",
+        "reading_th": "อะดิปะติ-พวา",
+        "name_th": "อธิบดี",
+        "meaning_th": "วันดีประจำปี",
+        "polarity": "ดี"
+      },
+      "nakhat": {
+        "term_my": "လူနက္ခတ်",
+        "reading_th": "ลู-นักขัต",
+        "meaning_th": "มนุษย์นักษัตร (นักษัตรคน)"
+      },
+      "naga_head": {
+        "label_my": "နဂါးခေါင်း",
+        "label_th": "ทิศหัวนาค",
+        "direction_my": "တောင်သို့လှည့်",
+        "direction_reading_th": "ตอง-โตะ-แล่",
+        "direction_th": "หันไปทางทิศใต้",
+        "full_raw_my": "နဂါးခေါင်း တောင်သို့လှည့်"
+      },
+      "special_days": [],
+      "events": [],
+      "other_terms_unmapped": [],
+      "day_summary": "ดี",
+      "day_summary_note": "ฤกษ์วัน: ရက်ရာဇာ (ดีมาก) | มหาภูต: อธิบดี (ดี) | ดิถี: ไม่ดี"
+    },
+    {
+      "date_iso": "2026-12-19",
+      "gregorian_date_th": "วันเสาร์ที่ 19 ธันวาคม ค.ศ. 2026",
+      "buddhist_era_date_th": "วันเสาร์ที่ 19 ธันวาคม พ.ศ. 2569",
+      "weekday_my": "စနေ",
+      "weekday_th": "วันเสาร์",
+      "myanmar_calendar": {
+        "myanmar_year_raw": "၁၃၈၈ ခုနှစ်",
+        "myanmar_year": 1388,
+        "month_my": "နတ်တော်",
+        "month_reading_th": "นัตดอ",
+        "thai_lunar_month": "เดือน ๑ (เดือนอ้าย)",
+        "phase_my": "လဆန်း",
+        "phase_th": "ข้างขึ้น",
+        "lunar_phase_raw_my": "နတ်တော်လဆန်း",
+        "lunar_day_my": "၁၀",
+        "lunar_day_num": 10,
+        "lunar_day_th": "ขึ้น 10 ค่ำ",
+        "lunar_day_auspiciousness": "ดี",
+        "lunar_day_meaning_th": "พรหม",
+        "lunar_day_meaning_my": "ဗြဟ္မာ"
+      },
+      "astrology_days_matched": [
+        {
+          "term_my": "ပြဿဒါး",
+          "reading_th": "ปยัด-ตะ-ดา / พยาธาดา",
+          "meaning_th": "วันพยาธาดา หลีกเลี่ยงงานมงคล",
+          "level_th": "เสีย",
+          "polarity": "เสีย"
+        },
+        {
+          "term_my": "သမားညို",
+          "reading_th": "ตะม๊า-ญโญ",
+          "meaning_th": "ฤกษ์ดำ, ฤกษ์เสียชนิดหนึ่ง",
+          "level_th": "เสีย",
+          "polarity": "เสีย"
+        }
+      ],
+      "mahabote": {
+        "term_my": "ရာဇာဖွား",
+        "reading_th": "ยาซา-พวา",
+        "name_th": "ราชา",
+        "meaning_th": "วันดีประจำปี",
+        "polarity": "ดี"
+      },
+      "nakhat": {
+        "term_my": "လူနက္ခတ်",
+        "reading_th": "ลู-นักขัต",
+        "meaning_th": "มนุษย์นักษัตร (นักษัตรคน)"
+      },
+      "naga_head": {
+        "label_my": "နဂါးခေါင်း",
+        "label_th": "ทิศหัวนาค",
+        "direction_my": "တောင်သို့လှည့်",
+        "direction_reading_th": "ตอง-โตะ-แล่",
+        "direction_th": "หันไปทางทิศใต้",
+        "full_raw_my": "နဂါးခေါင်း တောင်သို့လှည့်"
+      },
+      "special_days": [],
+      "events": [],
+      "other_terms_unmapped": [],
+      "day_summary": "เสีย",
+      "day_summary_note": "ฤกษ์วัน: ပြဿဒါး (เสีย), သမားညို (เสีย) | มหาภูต: ราชา (ดี) | ดิถี: ดี"
+    },
+    {
+      "date_iso": "2026-12-20",
+      "gregorian_date_th": "วันอาทิตย์ที่ 20 ธันวาคม ค.ศ. 2026",
+      "buddhist_era_date_th": "วันอาทิตย์ที่ 20 ธันวาคม พ.ศ. 2569",
+      "weekday_my": "တနင်္ဂနွေ",
+      "weekday_th": "วันอาทิตย์",
+      "myanmar_calendar": {
+        "myanmar_year_raw": "၁၃၈၈ ခုနှစ်",
+        "myanmar_year": 1388,
+        "month_my": "နတ်တော်",
+        "month_reading_th": "นัตดอ",
+        "thai_lunar_month": "เดือน ๑ (เดือนอ้าย)",
+        "phase_my": "လဆန်း",
+        "phase_th": "ข้างขึ้น",
+        "lunar_phase_raw_my": "နတ်တော်လဆန်း",
+        "lunar_day_my": "၁၁",
+        "lunar_day_num": 11,
+        "lunar_day_th": "ขึ้น 11 ค่ำ",
+        "lunar_day_auspiciousness": "ดี",
+        "lunar_day_meaning_th": "สิกกะ พระอินทร์",
+        "lunar_day_meaning_my": "သိကြား"
+      },
+      "astrology_days_matched": [
+        {
+          "term_my": "သမားညို",
+          "reading_th": "ตะม๊า-ญโญ",
+          "meaning_th": "ฤกษ์ดำ, ฤกษ์เสียชนิดหนึ่ง",
+          "level_th": "เสีย",
+          "polarity": "เสีย"
+        }
+      ],
+      "mahabote": {
+        "term_my": "အထွန်းဖွား",
+        "reading_th": "อะตุน-พวา",
+        "name_th": "ธงชัย",
+        "meaning_th": "วันดีประจำปี (ความเจริญรุ่งเรือง)",
+        "polarity": "ดี"
+      },
+      "nakhat": {
+        "term_my": "လူနက္ခတ်",
+        "reading_th": "ลู-นักขัต",
+        "meaning_th": "มนุษย์นักษัตร (นักษัตรคน)"
+      },
+      "naga_head": {
+        "label_my": "နဂါးခေါင်း",
+        "label_th": "ทิศหัวนาค",
+        "direction_my": "တောင်သို့လှည့်",
+        "direction_reading_th": "ตอง-โตะ-แล่",
+        "direction_th": "หันไปทางทิศใต้",
+        "full_raw_my": "နဂါးခေါင်း တောင်သို့လှည့်"
+      },
+      "special_days": [],
+      "events": [],
+      "other_terms_unmapped": [],
+      "day_summary": "มีทั้งดีและเสียปนกัน",
+      "day_summary_note": "ฤกษ์วัน: သမားညို (เสีย) | มหาภูต: ธงชัย (ดี) | ดิถี: ดี"
+    },
+    {
+      "date_iso": "2026-12-21",
+      "gregorian_date_th": "วันจันทร์ที่ 21 ธันวาคม ค.ศ. 2026",
+      "buddhist_era_date_th": "วันจันทร์ที่ 21 ธันวาคม พ.ศ. 2569",
+      "weekday_my": "တနင်္လာ",
+      "weekday_th": "วันจันทร์",
+      "myanmar_calendar": {
+        "myanmar_year_raw": "၁၃၈၈ ခုနှစ်",
+        "myanmar_year": 1388,
+        "month_my": "နတ်တော်",
+        "month_reading_th": "นัตดอ",
+        "thai_lunar_month": "เดือน ๑ (เดือนอ้าย)",
+        "phase_my": "လဆန်း",
+        "phase_th": "ข้างขึ้น",
+        "lunar_phase_raw_my": "နတ်တော်လဆန်း",
+        "lunar_day_my": "၁၂",
+        "lunar_day_num": 12,
+        "lunar_day_th": "ขึ้น 12 ค่ำ",
+        "lunar_day_auspiciousness": "ไม่ดี",
+        "lunar_day_meaning_th": "ข่วย หมา",
+        "lunar_day_meaning_my": "ခွေး"
+      },
+      "astrology_days_matched": [],
+      "mahabote": {
+        "term_my": "ဘင်္ဂဖွား",
+        "reading_th": "บิงกะ-พวา",
+        "name_th": "ภังคะ (โลกาวินาศ)",
+        "meaning_th": "วันเสียประจำปีที่ควรเลี่ยงหากเลี่ยงได้",
+        "polarity": "เสีย"
+      },
+      "nakhat": {
+        "term_my": "လူနက္ခတ်",
+        "reading_th": "ลู-นักขัต",
+        "meaning_th": "มนุษย์นักษัตร (นักษัตรคน)"
+      },
+      "naga_head": {
+        "label_my": "နဂါးခေါင်း",
+        "label_th": "ทิศหัวนาค",
+        "direction_my": "တောင်သို့လှည့်",
+        "direction_reading_th": "ตอง-โตะ-แล่",
+        "direction_th": "หันไปทางทิศใต้",
+        "full_raw_my": "နဂါးခေါင်း တောင်သို့လှည့်"
+      },
+      "special_days": [
+        {
+          "term_my": "နဂါးပေါ်",
+          "reading_th": "นะก๊า-ปอ",
+          "meaning_th": "วันนาคโผล่ / วันนาคปรากฏ (วันพิเศษตามเกณฑ์นาค)"
+        }
+      ],
+      "events": [],
+      "other_terms_unmapped": [],
+      "day_summary": "เสีย",
+      "day_summary_note": "ฤกษ์วัน: ไม่มีฤกษ์หลักจากหมวด 1–2 | มหาภูต: ภังคะ (โลกาวินาศ) (เสีย) | ดิถี: ไม่ดี"
+    },
+    {
+      "date_iso": "2026-12-22",
+      "gregorian_date_th": "วันอังคารที่ 22 ธันวาคม ค.ศ. 2026",
+      "buddhist_era_date_th": "วันอังคารที่ 22 ธันวาคม พ.ศ. 2569",
+      "weekday_my": "အင်္ဂါ",
+      "weekday_th": "วันอังคาร",
+      "myanmar_calendar": {
+        "myanmar_year_raw": "၁၃၈၈ ခုနှစ်",
+        "myanmar_year": 1388,
+        "month_my": "နတ်တော်",
+        "month_reading_th": "นัตดอ",
+        "thai_lunar_month": "เดือน ๑ (เดือนอ้าย)",
+        "phase_my": "လဆန်း",
+        "phase_th": "ข้างขึ้น",
+        "lunar_phase_raw_my": "နတ်တော်လဆန်း",
+        "lunar_day_my": "၁၃",
+        "lunar_day_num": 13,
+        "lunar_day_th": "ขึ้น 13 ค่ำ",
+        "lunar_day_auspiciousness": "ดี",
+        "lunar_day_meaning_th": "พระพรหม",
+        "lunar_day_meaning_my": "ဗြဟ္မာ"
+      },
+      "astrology_days_matched": [],
+      "mahabote": {
+        "term_my": "ပုတိဖွား",
+        "reading_th": "ปุติ-พวา",
+        "name_th": "ปุติ (อุบาทว์ / บูดเน่า)",
+        "meaning_th": "วันเสียประจำปี",
+        "polarity": "เสีย"
+      },
+      "nakhat": {
+        "term_my": "လူနက္ခတ်",
+        "reading_th": "ลู-นักขัต",
+        "meaning_th": "มนุษย์นักษัตร (นักษัตรคน)"
+      },
+      "naga_head": {
+        "label_my": "နဂါးခေါင်း",
+        "label_th": "ทิศหัวนาค",
+        "direction_my": "တောင်သို့လှည့်",
+        "direction_reading_th": "ตอง-โตะ-แล่",
+        "direction_th": "หันไปทางทิศใต้",
+        "full_raw_my": "နဂါးခေါင်း တောင်သို့လှည့်"
+      },
+      "special_days": [],
+      "events": [],
+      "other_terms_unmapped": [],
+      "day_summary": "มีทั้งดีและเสียปนกัน",
+      "day_summary_note": "ฤกษ์วัน: ไม่มีฤกษ์หลักจากหมวด 1–2 | มหาภูต: ปุติ (อุบาทว์ / บูดเน่า) (เสีย) | ดิถี: ดี"
+    },
+    {
+      "date_iso": "2026-12-23",
+      "gregorian_date_th": "วันพุธที่ 23 ธันวาคม ค.ศ. 2026",
+      "buddhist_era_date_th": "วันพุธที่ 23 ธันวาคม พ.ศ. 2569",
+      "weekday_my": "ဗုဒ္ဓဟူး",
+      "weekday_th": "วันพุธ",
+      "myanmar_calendar": {
+        "myanmar_year_raw": "၁၃၈၈ ခုနှစ်",
+        "myanmar_year": 1388,
+        "month_my": "နတ်တော်",
+        "month_reading_th": "นัตดอ",
+        "thai_lunar_month": "เดือน ๑ (เดือนอ้าย)",
+        "phase_my": "လဆန်း",
+        "phase_th": "ข้างขึ้น",
+        "lunar_phase_raw_my": "နတ်တော်လဆန်း",
+        "lunar_day_my": "၁၄",
+        "lunar_day_num": 14,
+        "lunar_day_th": "ขึ้น 14 ค่ำ",
+        "lunar_day_auspiciousness": "ดี",
+        "lunar_day_meaning_th": "ครุฑ กะฬุ่น",
+        "lunar_day_meaning_my": "ဂဠုန်"
+      },
+      "astrology_days_matched": [
+        {
+          "term_my": "ရက်ရာဇာ",
+          "reading_th": "แย็ก-ยาซา",
+          "meaning_th": "วันราชาโชค, วันแห่งความสำเร็จ เหมาะแก่การเริ่มกิจการสำคัญ",
+          "level_th": "ดีมาก",
+          "polarity": "ดี"
+        }
+      ],
+      "mahabote": {
+        "term_my": "သိုက်ဖွား",
+        "reading_th": "ไต๊-พวา",
+        "name_th": "ขุมทรัพย์",
+        "meaning_th": "วันดีประจำปี",
+        "polarity": "ดี"
+      },
+      "nakhat": {
+        "term_my": "လူနက္ခတ်",
+        "reading_th": "ลู-นักขัต",
+        "meaning_th": "มนุษย์นักษัตร (นักษัตรคน)"
+      },
+      "naga_head": {
+        "label_my": "နဂါးခေါင်း",
+        "label_th": "ทิศหัวนาค",
+        "direction_my": "တောင်သို့လှည့်",
+        "direction_reading_th": "ตอง-โตะ-แล่",
+        "direction_th": "หันไปทางทิศใต้",
+        "full_raw_my": "နဂါးခေါင်း တောင်သို့လှည့်"
+      },
+      "special_days": [
+        {
+          "term_my": "အဖိတ်နေ့",
+          "reading_th": "อะเพะ-เน่",
+          "meaning_th": "วันโกน (วันก่อนวันพระ 1 วัน)"
+        }
+      ],
+      "events": [],
+      "other_terms_unmapped": [],
+      "day_summary": "ดีมาก",
+      "day_summary_note": "ฤกษ์วัน: ရက်ရာဇာ (ดีมาก) | มหาภูต: ขุมทรัพย์ (ดี) | ดิถี: ดี"
+    },
+    {
+      "date_iso": "2026-12-24",
+      "gregorian_date_th": "วันพฤหัสบดีที่ 24 ธันวาคม ค.ศ. 2026",
+      "buddhist_era_date_th": "วันพฤหัสบดีที่ 24 ธันวาคม พ.ศ. 2569",
+      "weekday_my": "ကြာသာပတေး",
+      "weekday_th": "วันพฤหัสบดี",
+      "myanmar_calendar": {
+        "myanmar_year_raw": "၁၃၈၈ ခုနှစ်",
+        "myanmar_year": 1388,
+        "month_my": "နတ်တော်",
+        "month_reading_th": "นัตดอ",
+        "thai_lunar_month": "เดือน ๑ (เดือนอ้าย)",
+        "phase_my": "လပြည့်",
+        "phase_th": "วันเพ็ญ (ขึ้น 15 ค่ำ)",
+        "lunar_phase_raw_my": "နတ်တော်လပြည့်",
+        "lunar_day_my": "၁၅",
+        "lunar_day_num": 15,
+        "lunar_day_th": "ขึ้น 15 ค่ำ",
+        "lunar_day_auspiciousness": "ดี",
+        "lunar_day_meaning_th": "สิกกะ พระอินทร์",
+        "lunar_day_meaning_my": "သိကြား"
+      },
+      "astrology_days_matched": [
+        {
+          "term_my": "ပြဿဒါး",
+          "reading_th": "ปยัด-ตะ-ดา / พยาธาดา",
+          "meaning_th": "วันพยาธาดา หลีกเลี่ยงงานมงคล",
+          "level_th": "เสีย",
+          "polarity": "เสีย"
+        }
+      ],
+      "mahabote": {
+        "term_my": "မရဏဖွား",
+        "reading_th": "มะระณะ-พวา",
+        "name_th": "มรณะ",
+        "meaning_th": "วันเสียประจำปีที่ควรเลี่ยงหากเลี่ยงได้",
+        "polarity": "เสีย"
+      },
+      "nakhat": {
+        "term_my": "လူနက္ခတ်",
+        "reading_th": "ลู-นักขัต",
+        "meaning_th": "มนุษย์นักษัตร (นักษัตรคน)"
+      },
+      "naga_head": {
+        "label_my": "နဂါးခေါင်း",
+        "label_th": "ทิศหัวนาค",
+        "direction_my": "တောင်သို့လှည့်",
+        "direction_reading_th": "ตอง-โตะ-แล่",
+        "direction_th": "หันไปทางทิศใต้",
+        "full_raw_my": "နဂါးခေါင်း တောင်သို့လှည့်"
+      },
+      "special_days": [
+        {
+          "term_my": "ဥပုဒ်နေ့",
+          "reading_th": "อุโบะ-เน่",
+          "meaning_th": "วันพระ / วันอุโบสถ"
+        }
+      ],
+      "events": [
+        "วันคริสต์มาสอีฟ (ခရစ္စမတ်အကြိုနေ့)"
+      ],
+      "other_terms_unmapped": [],
+      "day_summary": "เสีย",
+      "day_summary_note": "ฤกษ์วัน: ပြဿဒါး (เสีย) | มหาภูต: มรณะ (เสีย) | ดิถี: ดี"
+    },
+    {
+      "date_iso": "2026-12-25",
+      "gregorian_date_th": "วันศุกร์ที่ 25 ธันวาคม ค.ศ. 2026",
+      "buddhist_era_date_th": "วันศุกร์ที่ 25 ธันวาคม พ.ศ. 2569",
+      "weekday_my": "သောကြာ",
+      "weekday_th": "วันศุกร์",
+      "myanmar_calendar": {
+        "myanmar_year_raw": "၁၃၈၈ ခုနှစ်",
+        "myanmar_year": 1388,
+        "month_my": "နတ်တော်",
+        "month_reading_th": "นัตดอ",
+        "thai_lunar_month": "เดือน ๑ (เดือนอ้าย)",
+        "phase_my": "လဆုတ်",
+        "phase_th": "ข้างแรม",
+        "lunar_phase_raw_my": "နတ်တော်လဆုတ်",
+        "lunar_day_my": "၁",
+        "lunar_day_num": 1,
+        "lunar_day_th": "แรม 1 ค่ำ",
+        "lunar_day_auspiciousness": "ดี",
+        "lunar_day_meaning_th": "ความดีงาม",
+        "lunar_day_meaning_my": "ကညာ"
+      },
+      "astrology_days_matched": [
+        {
+          "term_my": "ရက်ရာဇာ",
+          "reading_th": "แย็ก-ยาซา",
+          "meaning_th": "วันราชาโชค, วันแห่งความสำเร็จ เหมาะแก่การเริ่มกิจการสำคัญ",
+          "level_th": "ดีมาก",
+          "polarity": "ดี"
+        },
+        {
+          "term_my": "အမြိတ္တစုတ်",
+          "reading_th": "อะเมตตะโซะ",
+          "meaning_th": "วันอมฤตเสีย",
+          "level_th": "เสีย",
+          "polarity": "เสีย"
+        },
+        {
+          "term_my": "ရှမ်းရက်",
+          "reading_th": "ฉาน-แย็ก",
+          "meaning_th": "วันฉาน / วันเสียตามเกณฑ์ไทใหญ่",
+          "level_th": "เสีย",
+          "polarity": "เสีย"
+        }
+      ],
+      "mahabote": {
+        "term_my": "အဓိပတိဖွား",
+        "reading_th": "อะดิปะติ-พวา",
+        "name_th": "อธิบดี",
+        "meaning_th": "วันดีประจำปี",
+        "polarity": "ดี"
+      },
+      "nakhat": {
+        "term_my": "လူနက္ခတ်",
+        "reading_th": "ลู-นักขัต",
+        "meaning_th": "มนุษย์นักษัตร (นักษัตรคน)"
+      },
+      "naga_head": {
+        "label_my": "နဂါးခေါင်း",
+        "label_th": "ทิศหัวนาค",
+        "direction_my": "တောင်သို့လှည့်",
+        "direction_reading_th": "ตอง-โตะ-แล่",
+        "direction_th": "หันไปทางทิศใต้",
+        "full_raw_my": "နဂါးခေါင်း တောင်သို့လှည့်"
+      },
+      "special_days": [],
+      "events": [
+        "วันคริสต์มาส (ခရစ္စမတ်နေ့)"
+      ],
+      "other_terms_unmapped": [],
+      "day_summary": "มีทั้งดีและเสียปนกัน",
+      "day_summary_note": "ฤกษ์วัน: ရက်ရာဇာ (ดีมาก), အမြိတ္တစုတ် (เสีย), ရှမ်းရက် (เสีย) | มหาภูต: อธิบดี (ดี) | ดิถี: ดี"
+    },
+    {
+      "date_iso": "2026-12-26",
+      "gregorian_date_th": "วันเสาร์ที่ 26 ธันวาคม ค.ศ. 2026",
+      "buddhist_era_date_th": "วันเสาร์ที่ 26 ธันวาคม พ.ศ. 2569",
+      "weekday_my": "စနေ",
+      "weekday_th": "วันเสาร์",
+      "myanmar_calendar": {
+        "myanmar_year_raw": "၁၃၈၈ ခုနှစ်",
+        "myanmar_year": 1388,
+        "month_my": "နတ်တော်",
+        "month_reading_th": "นัตดอ",
+        "thai_lunar_month": "เดือน ๑ (เดือนอ้าย)",
+        "phase_my": "လဆုတ်",
+        "phase_th": "ข้างแรม",
+        "lunar_phase_raw_my": "နတ်တော်လဆုတ်",
+        "lunar_day_my": "၂",
+        "lunar_day_num": 2,
+        "lunar_day_th": "แรม 2 ค่ำ",
+        "lunar_day_auspiciousness": "ไม่ดี",
+        "lunar_day_meaning_th": "เสือ",
+        "lunar_day_meaning_my": "ကျား"
+      },
+      "astrology_days_matched": [
+        {
+          "term_my": "ပြဿဒါး",
+          "reading_th": "ปยัด-ตะ-ดา / พยาธาดา",
+          "meaning_th": "วันพยาธาดา หลีกเลี่ยงงานมงคล",
+          "level_th": "เสีย",
+          "polarity": "เสีย"
+        },
+        {
+          "term_my": "သမားညို",
+          "reading_th": "ตะม๊า-ญโญ",
+          "meaning_th": "ฤกษ์ดำ, ฤกษ์เสียชนิดหนึ่ง",
+          "level_th": "เสีย",
+          "polarity": "เสีย"
+        },
+        {
+          "term_my": "ရက်ယုတ်မာ",
+          "reading_th": "แย็ก-โยะ-มา",
+          "meaning_th": "วันร้าย, วันอัปมงคล",
+          "level_th": "เสียมาก",
+          "polarity": "เสีย"
+        }
+      ],
+      "mahabote": {
+        "term_my": "ရာဇာဖွား",
+        "reading_th": "ยาซา-พวา",
+        "name_th": "ราชา",
+        "meaning_th": "วันดีประจำปี",
+        "polarity": "ดี"
+      },
+      "nakhat": {
+        "term_my": "လူနက္ခတ်",
+        "reading_th": "ลู-นักขัต",
+        "meaning_th": "มนุษย์นักษัตร (นักษัตรคน)"
+      },
+      "naga_head": {
+        "label_my": "နဂါးခေါင်း",
+        "label_th": "ทิศหัวนาค",
+        "direction_my": "တောင်သို့လှည့်",
+        "direction_reading_th": "ตอง-โตะ-แล่",
+        "direction_th": "หันไปทางทิศใต้",
+        "full_raw_my": "နဂါးခေါင်း တောင်သို့လှည့်"
+      },
+      "special_days": [
+        {
+          "term_my": "နဂါးပေါ်",
+          "reading_th": "นะก๊า-ปอ",
+          "meaning_th": "วันนาคโผล่ / วันนาคปรากฏ (วันพิเศษตามเกณฑ์นาค)"
+        }
+      ],
+      "events": [],
+      "other_terms_unmapped": [],
+      "day_summary": "เสียมาก",
+      "day_summary_note": "ฤกษ์วัน: ပြဿဒါး (เสีย), သမားညို (เสีย), ရက်ယုတ်မာ (เสียมาก) | มหาภูต: ราชา (ดี) | ดิถี: ไม่ดี"
+    },
+    {
+      "date_iso": "2026-12-27",
+      "gregorian_date_th": "วันอาทิตย์ที่ 27 ธันวาคม ค.ศ. 2026",
+      "buddhist_era_date_th": "วันอาทิตย์ที่ 27 ธันวาคม พ.ศ. 2569",
+      "weekday_my": "တနင်္ဂနွေ",
+      "weekday_th": "วันอาทิตย์",
+      "myanmar_calendar": {
+        "myanmar_year_raw": "၁၃၈၈ ခုနှစ်",
+        "myanmar_year": 1388,
+        "month_my": "နတ်တော်",
+        "month_reading_th": "นัตดอ",
+        "thai_lunar_month": "เดือน ๑ (เดือนอ้าย)",
+        "phase_my": "လဆုတ်",
+        "phase_th": "ข้างแรม",
+        "lunar_phase_raw_my": "နတ်တော်လဆုတ်",
+        "lunar_day_my": "၃",
+        "lunar_day_num": 3,
+        "lunar_day_th": "แรม 3 ค่ำ",
+        "lunar_day_auspiciousness": "ไม่ดี",
+        "lunar_day_meaning_th": "ผีนัต",
+        "lunar_day_meaning_my": "နတ်"
+      },
+      "astrology_days_matched": [
+        {
+          "term_my": "သမားညို",
+          "reading_th": "ตะม๊า-ญโญ",
+          "meaning_th": "ฤกษ์ดำ, ฤกษ์เสียชนิดหนึ่ง",
+          "level_th": "เสีย",
+          "polarity": "เสีย"
+        },
+        {
+          "term_my": "မဟာရက်ကြမ်း",
+          "reading_th": "มหา-แย็ก-จัม",
+          "meaning_th": "วันร้ายใหญ่, วันอัปมงคลร้ายแรง",
+          "level_th": "เสียมากที่สุด",
+          "polarity": "เสีย"
+        }
+      ],
+      "mahabote": {
+        "term_my": "အထွန်းဖွား",
+        "reading_th": "อะตุน-พวา",
+        "name_th": "ธงชัย",
+        "meaning_th": "วันดีประจำปี (ความเจริญรุ่งเรือง)",
+        "polarity": "ดี"
+      },
+      "nakhat": {
+        "term_my": "လူနက္ခတ်",
+        "reading_th": "ลู-นักขัต",
+        "meaning_th": "มนุษย์นักษัตร (นักษัตรคน)"
+      },
+      "naga_head": {
+        "label_my": "နဂါးခေါင်း",
+        "label_th": "ทิศหัวนาค",
+        "direction_my": "တောင်သို့လှည့်",
+        "direction_reading_th": "ตอง-โตะ-แล่",
+        "direction_th": "หันไปทางทิศใต้",
+        "full_raw_my": "နဂါးခေါင်း တောင်သို့လှည့်"
+      },
+      "special_days": [],
+      "events": [],
+      "other_terms_unmapped": [],
+      "day_summary": "เสียมากที่สุด",
+      "day_summary_note": "ฤกษ์วัน: သမားညို (เสีย), မဟာရက်ကြမ်း (เสียมากที่สุด) | มหาภูต: ธงชัย (ดี) | ดิถี: ไม่ดี"
+    },
+    {
+      "date_iso": "2026-12-28",
+      "gregorian_date_th": "วันจันทร์ที่ 28 ธันวาคม ค.ศ. 2026",
+      "buddhist_era_date_th": "วันจันทร์ที่ 28 ธันวาคม พ.ศ. 2569",
+      "weekday_my": "တနင်္လာ",
+      "weekday_th": "วันจันทร์",
+      "myanmar_calendar": {
+        "myanmar_year_raw": "၁၃၈၈ ခုနှစ်",
+        "myanmar_year": 1388,
+        "month_my": "နတ်တော်",
+        "month_reading_th": "นัตดอ",
+        "thai_lunar_month": "เดือน ๑ (เดือนอ้าย)",
+        "phase_my": "လဆုတ်",
+        "phase_th": "ข้างแรม",
+        "lunar_phase_raw_my": "နတ်တော်လဆုတ်",
+        "lunar_day_my": "၄",
+        "lunar_day_num": 4,
+        "lunar_day_th": "แรม 4 ค่ำ",
+        "lunar_day_auspiciousness": "ดี",
+        "lunar_day_meaning_th": "วัว",
+        "lunar_day_meaning_my": "နွား"
+      },
+      "astrology_days_matched": [
+        {
+          "term_my": "ဝါရမိတ္တုကြီး",
+          "reading_th": "วาระมิตตูจี",
+          "meaning_th": "วันอริใหญ่",
+          "level_th": "เสียมาก",
+          "polarity": "เสีย"
+        },
+        {
+          "term_my": "ရက်ပုပ်",
+          "reading_th": "แย็ก-โปะ / แย็ก-ปุ๊บ",
+          "meaning_th": "วันเสีย, วันอัปมงคล",
+          "level_th": "เสียมาก",
+          "polarity": "เสีย"
+        }
+      ],
+      "mahabote": {
+        "term_my": "ဘင်္ဂဖွား",
+        "reading_th": "บิงกะ-พวา",
+        "name_th": "ภังคะ (โลกาวินาศ)",
+        "meaning_th": "วันเสียประจำปีที่ควรเลี่ยงหากเลี่ยงได้",
+        "polarity": "เสีย"
+      },
+      "nakhat": {
+        "term_my": "လူနက္ခတ်",
+        "reading_th": "ลู-นักขัต",
+        "meaning_th": "มนุษย์นักษัตร (นักษัตรคน)"
+      },
+      "naga_head": {
+        "label_my": "နဂါးခေါင်း",
+        "label_th": "ทิศหัวนาค",
+        "direction_my": "တောင်သို့လှည့်",
+        "direction_reading_th": "ตอง-โตะ-แล่",
+        "direction_th": "หันไปทางทิศใต้",
+        "full_raw_my": "နဂါးခေါင်း တောင်သို့လှည့်"
+      },
+      "special_days": [],
+      "events": [],
+      "other_terms_unmapped": [],
+      "day_summary": "เสียมาก",
+      "day_summary_note": "ฤกษ์วัน: ဝါရမိတ္တုကြီး (เสียมาก), ရက်ပုပ် (เสียมาก) | มหาภูต: ภังคะ (โลกาวินาศ) (เสีย) | ดิถี: ดี"
+    },
+    {
+      "date_iso": "2026-12-29",
+      "gregorian_date_th": "วันอังคารที่ 29 ธันวาคม ค.ศ. 2026",
+      "buddhist_era_date_th": "วันอังคารที่ 29 ธันวาคม พ.ศ. 2569",
+      "weekday_my": "အင်္ဂါ",
+      "weekday_th": "วันอังคาร",
+      "myanmar_calendar": {
+        "myanmar_year_raw": "၁၃၈၈ ခုနှစ်",
+        "myanmar_year": 1388,
+        "month_my": "နတ်တော်",
+        "month_reading_th": "นัตดอ",
+        "thai_lunar_month": "เดือน ๑ (เดือนอ้าย)",
+        "phase_my": "လဆုတ်",
+        "phase_th": "ข้างแรม",
+        "lunar_phase_raw_my": "နတ်တော်လဆုတ်",
+        "lunar_day_my": "၅",
+        "lunar_day_num": 5,
+        "lunar_day_th": "แรม 5 ค่ำ",
+        "lunar_day_auspiciousness": "ไม่ดี",
+        "lunar_day_meaning_th": "ช้าง",
+        "lunar_day_meaning_my": "ဆင်"
+      },
+      "astrology_days_matched": [],
+      "mahabote": {
+        "term_my": "ပုတိဖွား",
+        "reading_th": "ปุติ-พวา",
+        "name_th": "ปุติ (อุบาทว์ / บูดเน่า)",
+        "meaning_th": "วันเสียประจำปี",
+        "polarity": "เสีย"
+      },
+      "nakhat": {
+        "term_my": "လူနက္ခတ်",
+        "reading_th": "ลู-นักขัต",
+        "meaning_th": "มนุษย์นักษัตร (นักษัตรคน)"
+      },
+      "naga_head": {
+        "label_my": "နဂါးခေါင်း",
+        "label_th": "ทิศหัวนาค",
+        "direction_my": "တောင်သို့လှည့်",
+        "direction_reading_th": "ตอง-โตะ-แล่",
+        "direction_th": "หันไปทางทิศใต้",
+        "full_raw_my": "နဂါးခေါင်း တောင်သို့လှည့်"
+      },
+      "special_days": [],
+      "events": [],
+      "other_terms_unmapped": [],
+      "day_summary": "เสีย",
+      "day_summary_note": "ฤกษ์วัน: ไม่มีฤกษ์หลักจากหมวด 1–2 | มหาภูต: ปุติ (อุบาทว์ / บูดเน่า) (เสีย) | ดิถี: ไม่ดี"
+    },
+    {
+      "date_iso": "2026-12-30",
+      "gregorian_date_th": "วันพุธที่ 30 ธันวาคม ค.ศ. 2026",
+      "buddhist_era_date_th": "วันพุธที่ 30 ธันวาคม พ.ศ. 2569",
+      "weekday_my": "ဗုဒ္ဓဟူး",
+      "weekday_th": "วันพุธ",
+      "myanmar_calendar": {
+        "myanmar_year_raw": "၁၃၈၈ ခုနှစ်",
+        "myanmar_year": 1388,
+        "month_my": "နတ်တော်",
+        "month_reading_th": "นัตดอ",
+        "thai_lunar_month": "เดือน ๑ (เดือนอ้าย)",
+        "phase_my": "လဆုတ်",
+        "phase_th": "ข้างแรม",
+        "lunar_phase_raw_my": "နတ်တော်လဆုတ်",
+        "lunar_day_my": "၆",
+        "lunar_day_num": 6,
+        "lunar_day_th": "แรม 6 ค่ำ",
+        "lunar_day_auspiciousness": "ดี",
+        "lunar_day_meaning_th": "ครุฑ กะฬุ่น",
+        "lunar_day_meaning_my": "ဂဠုန်"
+      },
+      "astrology_days_matched": [
+        {
+          "term_my": "ရက်ရာဇာ",
+          "reading_th": "แย็ก-ยาซา",
+          "meaning_th": "วันราชาโชค, วันแห่งความสำเร็จ เหมาะแก่การเริ่มกิจการสำคัญ",
+          "level_th": "ดีมาก",
+          "polarity": "ดี"
+        }
+      ],
+      "mahabote": {
+        "term_my": "သိုက်ဖွား",
+        "reading_th": "ไต๊-พวา",
+        "name_th": "ขุมทรัพย์",
+        "meaning_th": "วันดีประจำปี",
+        "polarity": "ดี"
+      },
+      "nakhat": {
+        "term_my": "လူနက္ခတ်",
+        "reading_th": "ลู-นักขัต",
+        "meaning_th": "มนุษย์นักษัตร (นักษัตรคน)"
+      },
+      "naga_head": {
+        "label_my": "နဂါးခေါင်း",
+        "label_th": "ทิศหัวนาค",
+        "direction_my": "တောင်သို့လှည့်",
+        "direction_reading_th": "ตอง-โตะ-แล่",
+        "direction_th": "หันไปทางทิศใต้",
+        "full_raw_my": "နဂါးခေါင်း တောင်သို့လှည့်"
+      },
+      "special_days": [],
+      "events": [],
+      "other_terms_unmapped": [],
+      "day_summary": "ดีมาก",
+      "day_summary_note": "ฤกษ์วัน: ရက်ရာဇာ (ดีมาก) | มหาภูต: ขุมทรัพย์ (ดี) | ดิถี: ดี"
+    },
+    {
+      "date_iso": "2026-12-31",
+      "gregorian_date_th": "วันพฤหัสบดีที่ 31 ธันวาคม ค.ศ. 2026",
+      "buddhist_era_date_th": "วันพฤหัสบดีที่ 31 ธันวาคม พ.ศ. 2569",
+      "weekday_my": "ကြာသာပတေး",
+      "weekday_th": "วันพฤหัสบดี",
+      "myanmar_calendar": {
+        "myanmar_year_raw": "၁၃၈၈ ခုနှစ်",
+        "myanmar_year": 1388,
+        "month_my": "နတ်တော်",
+        "month_reading_th": "นัตดอ",
+        "thai_lunar_month": "เดือน ๑ (เดือนอ้าย)",
+        "phase_my": "လဆုတ်",
+        "phase_th": "ข้างแรม",
+        "lunar_phase_raw_my": "နတ်တော်လဆုတ်",
+        "lunar_day_my": "၇",
+        "lunar_day_num": 7,
+        "lunar_day_th": "แรม 7 ค่ำ",
+        "lunar_day_auspiciousness": "ไม่ดี",
+        "lunar_day_meaning_th": "จัณฑาล ขอทาน",
+        "lunar_day_meaning_my": "ဒွန်းစဏ္ဍား"
+      },
+      "astrology_days_matched": [
+        {
+          "term_my": "ပြဿဒါး",
+          "reading_th": "ปยัด-ตะ-ดา / พยาธาดา",
+          "meaning_th": "วันพยาธาดา หลีกเลี่ยงงานมงคล",
+          "level_th": "เสีย",
+          "polarity": "เสีย"
+        }
+      ],
+      "mahabote": {
+        "term_my": "မရဏဖွား",
+        "reading_th": "มะระณะ-พวา",
+        "name_th": "มรณะ",
+        "meaning_th": "วันเสียประจำปีที่ควรเลี่ยงหากเลี่ยงได้",
+        "polarity": "เสีย"
+      },
+      "nakhat": {
+        "term_my": "လူနက္ခတ်",
+        "reading_th": "ลู-นักขัต",
+        "meaning_th": "มนุษย์นักษัตร (นักษัตรคน)"
+      },
+      "naga_head": {
+        "label_my": "နဂါးခေါင်း",
+        "label_th": "ทิศหัวนาค",
+        "direction_my": "တောင်သို့လှည့်",
+        "direction_reading_th": "ตอง-โตะ-แล่",
+        "direction_th": "หันไปทางทิศใต้",
+        "full_raw_my": "နဂါးခေါင်း တောင်သို့လှည့်"
+      },
+      "special_days": [
+        {
+          "term_my": "အဖိတ်နေ့",
+          "reading_th": "อะเพะ-เน่",
+          "meaning_th": "วันโกน (วันก่อนวันพระ 1 วัน)"
+        }
+      ],
+      "events": [
+        "วันส่งท้ายปีเก่า (နှစ်သစ်ကူးအကြိုနေ့)"
+      ],
+      "other_terms_unmapped": [],
+      "day_summary": "เสีย",
+      "day_summary_note": "ฤกษ์วัน: ပြဿဒါး (เสีย) | มหาภูต: มรณะ (เสีย) | ดิถี: ไม่ดี"
+    }
+  ],
+  "missing_glossary_terms": {
+    "astrology_and_calendar_terms": [],
+    "events_and_holidays": []
+  }
+}
