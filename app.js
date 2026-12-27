@@ -635,6 +635,19 @@ function renderCalendar(yearData) {
       ? `<span class="leap-mini-tag">อธิกมาส</span>`
       : "";
 
+    const dithiAusp = mc.lunar_day_auspiciousness || "";
+    const dithiMeaning = mc.lunar_day_meaning_th || "";
+    const dithiCls = dithiAusp === "ดี" ? "good" : (dithiAusp === "ไม่ดี" ? "bad" : "neutral");
+    const dithiTip = [
+      "เกณฑ์ดิถี:",
+      dithiAusp,
+      dithiMeaning ? `— ${dithiMeaning}` : "",
+      mc.lunar_day_meaning_my ? `(${mc.lunar_day_meaning_my})` : ""
+    ].filter(Boolean).join(" ");
+    const dithiHtml = (dithiAusp || dithiMeaning)
+      ? `<div class="dithi-line" title="${escapeAttr(dithiTip)}">${dithiAusp ? `<span class="dithi-pill ${dithiCls}">${escapeHtml(dithiAusp)}</span>` : ""}${dithiMeaning ? `<span class="dithi-meaning">${escapeHtml(dithiMeaning)}</span>` : ""}</div>`
+      : "";
+
     const astroChipsHtml = (d.astrology_days_matched || []).length > 0
       ? `<div class="cell-astro-list" aria-label="ฤกษ์วันภาษาพม่า">${(d.astrology_days_matched || []).map((a) => {
           const lv = a.level_th || a.polarity || "ปานกลาง";
@@ -649,7 +662,7 @@ function renderCalendar(yearData) {
         class="${classes.join(" ")}"
         data-iso="${iso}"
         data-level="${d.day_summary}"
-        aria-label="${escapeAttr(d.buddhist_era_date_th + ' ระดับ ' + d.day_summary + ' ' + lunarShort)}"
+        aria-label="${escapeAttr(d.buddhist_era_date_th + ' ระดับ ' + d.day_summary + ' ' + lunarShort + (dithiAusp ? ' เกณฑ์ดิถี' + dithiAusp : ''))}"
       >
         <div class="day-cell-top">
           <span class="day-num-wrap">
@@ -659,6 +672,7 @@ function renderCalendar(yearData) {
         </div>
         <div class="day-cell-mid">
           <span class="lunar-short">${escapeHtml(lunarShort)}</span>
+          ${dithiHtml}
           ${leapTag}
           ${astroChipsHtml}
         </div>
@@ -938,7 +952,7 @@ async function openDrawerByIso(iso) {
         <div class="kv-key">ดิถี / ข้าง</div>
         <div class="kv-val"><strong>${escapeHtml(mc.lunar_day_th || "-")}</strong> · ${escapeHtml(mc.phase_th || "")}</div>
         <div class="kv-key">เกณฑ์ดิถี</div>
-        <div class="kv-val">${escapeHtml(mc.lunar_day_auspiciousness || "-")} — ${escapeHtml(mc.lunar_day_meaning_th || "-")} <span class="myanmar-text muted-text">(${escapeHtml(mc.lunar_day_meaning_my || "")})</span></div>
+        <div class="kv-val drawer-dithi-val">${mc.lunar_day_auspiciousness ? `<span class="dithi-pill ${mc.lunar_day_auspiciousness === "ดี" ? "good" : (mc.lunar_day_auspiciousness === "ไม่ดี" ? "bad" : "neutral")}">${escapeHtml(mc.lunar_day_auspiciousness)}</span>` : "-"} <span>${escapeHtml(mc.lunar_day_meaning_th || "-")}</span> ${mc.lunar_day_meaning_my ? `<span class="myanmar-text muted-text">(${escapeHtml(mc.lunar_day_meaning_my)})</span>` : ""}</div>
       </div>
     </section>
 

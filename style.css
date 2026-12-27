@@ -878,6 +878,60 @@ button, input, select {
   line-height: 1.25;
 }
 
+.dithi-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 3px;
+  width: 100%;
+  line-height: 1.2;
+}
+
+.dithi-pill {
+  display: inline-flex;
+  align-items: center;
+  font-size: 9.5px;
+  font-weight: 700;
+  line-height: 1.25;
+  padding: 0 4px;
+  border-radius: 2px;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.dithi-pill.good {
+  color: var(--c-best);
+  background: #e8f0e6;
+  border-color: #8eb395;
+}
+
+.dithi-pill.bad {
+  color: var(--c-very-bad);
+  background: #f2ded8;
+  border-color: #c27b70;
+}
+
+.dithi-pill.neutral {
+  color: var(--c-neutral);
+  background: #ece8df;
+  border-color: #bfb8aa;
+}
+
+.dithi-meaning {
+  font-size: 9.5px;
+  color: var(--ink-muted);
+  font-weight: 500;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.drawer-dithi-val {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
 .cell-astro-list {
   display: flex;
   flex-wrap: wrap;
@@ -1470,6 +1524,10 @@ body.simple-mode .day-cell[data-level="ปานกลาง"]:hover {
   .lunar-short {
     font-size: 9.5px;
     line-height: 1.15;
+  }
+  .dithi-pill,
+  .dithi-meaning {
+    font-size: 8.5px;
   }
   .astro-my-chip {
     font-size: 9px;

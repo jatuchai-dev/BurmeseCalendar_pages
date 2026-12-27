@@ -1,6 +1,6 @@
 # Handoff — GitHub Pages / Static Hosting Bundle (`BurmeseCalendar_pages`)
 
-**อัปเดตล่าสุด:** 2026-12-27  
+**อัปเดตล่าสุด:** 2026-12-27 (ซิงก์ป้ายเกณฑ์ดิถี `lunar_day_auspiciousness` + `lunar_day_meaning_th` จาก `BurmeseCalendar\web\` โดยคง `dataBasePath: "./data/"`)  
 **โฟลเดอร์งาน:** `D:\000-GA\ahba\BurmeseCalendar_pages\`  
 **สถานะ:** พร้อมอัปโหลดขึ้น GitHub Pages / Vercel / Cloudflare Pages / Netlify ได้ทันที
 
