@@ -1048,6 +1048,54 @@ body.simple-mode .day-cell[data-level="ปานกลาง"]:hover {
   opacity: 0.94;
 }
 
+/* ---------- January Whole-Month Summary Card ---------- */
+.jan-summary-card {
+  margin-top: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-top: 3px double var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 13px 16px;
+}
+
+.jan-summary-title {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--border);
+}
+
+.jan-summary-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.jan-summary-line {
+  margin: 0;
+  padding: 3px 8px;
+  border-left: 3px solid var(--border-strong);
+  background: var(--surface-soft);
+}
+.jan-summary-line.best { border-left-color: var(--c-best); }
+.jan-summary-line.good { border-left-color: var(--c-good); }
+.jan-summary-line.mid  { border-left-color: var(--c-mixed); }
+.jan-summary-line.bad  { border-left-color: var(--c-very-bad); }
+
+.jan-summary-note {
+  margin: 9px 0 0;
+  padding-top: 6px;
+  border-top: 1px dashed var(--border);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
 /* ---------- Search Results Card ---------- */
 .results-card {
   margin-top: 16px;

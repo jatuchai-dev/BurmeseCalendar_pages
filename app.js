@@ -93,6 +93,7 @@ function bindElements() {
     "levelFilters", "selectAllLevels", "clearAllLevels", "specialFilters", "clearSpecialFilters",
     "statsTitle", "statsSummary", "errorBanner", "loadingOverlay", "loadingText",
     "calendarView", "calendarMonthTitle", "calendarMonthMeta", "calendarBadges", "calendarGrid",
+    "januarySummarySection", "januarySummaryTitle", "januarySummaryLines",
     "searchResultsSection", "searchResultsTitle", "searchResultsList", "resetAllFiltersBtn",
     "indexView", "indexYearTitle", "indexYearMeta", "indexWanphraOnly", "indexWeekendOnly",
     "indexKpiRow", "indexMonthsContainer",
@@ -696,7 +697,36 @@ function renderCalendar(yearData) {
     btn.addEventListener("click", () => openDrawerByIso(btn.dataset.iso));
   });
 
+  renderJanuarySummary(monthDays);
   renderSearchResults(yearData);
+}
+
+function renderJanuarySummary(monthDays) {
+  if (!el.januarySummarySection) return;
+  if (state.month !== 1 || monthDays.length === 0) {
+    el.januarySummarySection.hidden = true;
+    return;
+  }
+
+  const bestDays = monthDays.filter((d) => d.day_summary === "ดีมาก").map((d) => Number(d.date_iso.slice(8, 10)));
+  const goodDays = monthDays.filter((d) => d.day_summary === "ดี").map((d) => Number(d.date_iso.slice(8, 10)));
+  const midDays = monthDays.filter((d) => d.day_summary === "ปานกลาง").map((d) => Number(d.date_iso.slice(8, 10)));
+  const mixDays = monthDays.filter((d) => d.day_summary === "มีทั้งดีและเสียปนกัน").map((d) => Number(d.date_iso.slice(8, 10)));
+  const badDays = monthDays.filter((d) => ["เสีย", "เสียมาก", "เสียมากที่สุด"].includes(d.day_summary)).map((d) => Number(d.date_iso.slice(8, 10)));
+
+  const fmtNums = (arr) => (arr.length > 0 ? arr.join(", ") : "-");
+  const midText = mixDays.length > 0
+    ? `ฤกษ์ปานกลางวันที่ ${fmtNums(midDays)}, มกราคม (มีทั้งดีและเสียปนกันวันที่ ${mixDays.join(", ")})`
+    : `ฤกษ์ปานกลางวันที่ ${fmtNums(midDays)}, มกราคม`;
+
+  el.januarySummaryTitle.textContent = `สรุปฤกษ์เดือนมกราคม พ.ศ. ${state.yearBe} (ค.ศ. ${state.yearBe - 543})`;
+  el.januarySummaryLines.innerHTML = `
+    <p class="jan-summary-line best">ฤกษ์ดีมากวันที่ ${escapeHtml(fmtNums(bestDays))}, มกราคม</p>
+    <p class="jan-summary-line good">ฤกษ์ดีวันที่ ${escapeHtml(fmtNums(goodDays))}, มกราคม</p>
+    <p class="jan-summary-line mid">${escapeHtml(midText)}</p>
+    <p class="jan-summary-line bad">ฤกษ์เสียวันที่ ${escapeHtml(fmtNums(badDays))}, มกราคม</p>
+  `;
+  el.januarySummarySection.hidden = false;
 }
 
 function updateSidebarCounts(days, statsTitle) {
