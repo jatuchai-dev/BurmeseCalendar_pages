@@ -561,7 +561,7 @@ function renderCalendar(yearData) {
   const todayIso = getLocalTodayIso();
 
   // Header
-  el.calendarMonthTitle.textContent = `ปฏิทินฤกษ์มงคลตำราหลวงปู่โอภาส โอภาโส เดือน ${THAI_MONTHS[state.month - 1]} พ.ศ. ${state.yearBe} (ค.ศ. ${ce})`;
+  el.calendarMonthTitle.textContent = `ปฏิทินฤกษ์มงคลตำราหลวงปู่โอภาส โอภาโส ${THAI_MONTHS[state.month - 1]} พ.ศ. ${state.yearBe} (ค.ศ. ${ce})`;
 
   const myanmarYears = [...new Set(monthDays.map((d) => d.myanmar_calendar?.myanmar_year).filter(Boolean))];
   const myanmarMonths = [];
